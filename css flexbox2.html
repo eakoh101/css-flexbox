@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout เว็บไซต์</title>
+    <style>
+        /* CSS ส่วนจัดรูปแบบ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* ให้ความสูงเต็มหน้าจอพอดี */
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* ส่วนบนสุด (Header) */
+        header {
+            background-color: #008282; /* สีเขียวหัวเป็ด */
+            padding: 20px;
+            color: #000;
+        }
+
+        /* ส่วนกลางที่แบ่งเป็น 3 คอลัมน์ */
+        .container {
+            display: flex;
+            flex: 1; /* ยืดเนื้อหาให้เต็มพื้นที่ว่างระหว่าง Header และ Footer */
+            background-color: #fff; /* สีพื้นหลังสีขาวทำหน้าที่เป็นเส้นคั่น */
+            gap: 4px; /* ระยะห่างระหว่างคอลัมน์ (เส้นสีขาว) */
+        }
+
+        /* ตั้งค่าคอลัมน์ทั้ง 3 อัน */
+        nav, main, aside {
+            background-color: #FFA500; /* สีส้ม */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        nav { flex: 1; }   /* ฝั่งซ้าย (Navigation) */
+        main { flex: 2; }  /* ตรงกลาง (Content) ให้กว้างกว่าด้านข้าง */
+        aside { flex: 1; } /* ฝั่งขวา (Advertisement) */
+
+        /* ส่วนล่างสุด (Footer) */
+        footer {
+            background-color: #FDF5E6; /* สีครีม/เหลืองนวล */
+            padding: 20px;
+            color: #000;
+        }
+
+        /* ทำให้ดูดีขึ้นเมื่อเปิดในมือถือ */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column; /* เปลี่ยนจากแนวนอนเป็นแนวตั้งเมื่อจอกันแคบ */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>Header</header>
+
+    <div class="container">
+        <nav>Navigation</nav>
+        <main>Content</main>
+        <aside>Advertisement</aside>
+    </div>
+
+    <footer>Footer</footer>
+
+</body>
+</html>

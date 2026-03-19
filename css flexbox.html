@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Pricing Table</title>
+    <style>
+        /* พื้นหลังไล่เฉดสีตามรูป */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #e879f9, #3b82f6);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Container หลักที่เก็บทั้ง 3 การ์ด */
+        .container {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        /* ตกแต่ง Card ทั่วไป */
+        .card {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            padding: 40px 20px;
+            width: 200px;
+            text-align: center;
+            color: #333;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* ตกแต่ง Card กลาง (DOG) ให้เด่นกว่า */
+        .card.featured {
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: scale(1.1); /* ขยายขนาด */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 { margin: 0 0 20px; font-weight: bold; }
+        p { font-size: 0.9rem; line-height: 1.4; margin-bottom: 20px; }
+        
+        .list-item {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            font-size: 0.85rem;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            margin: 20px 0;
+            font-weight: normal;
+        }
+
+        /* ปุ่มสีเหลือง */
+        .btn {
+            background-color: #ffff00;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            display: inline-block;
+            text-decoration: none;
+            color: #333;
+            width: 80%;
+        }
+
+        .btn:hover { background-color: #eeee00; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- CAT CARD -->
+        <div class="card">
+            <h2>CAT</h2>
+            <p>Common, yet regarded by many as the worst house pet.</p>
+            <div class="list-item">Scratches everything</div>
+            <div class="list-item">Easily lost for days</div>
+            <div class="list-item">Kind of a bummer</div>
+            <div class="price">free</div>
+            <a href="#" class="btn">🐱 Really?</a>
+        </div>
+
+        <!-- DOG CARD (Featured) -->
+        <div class="card featured">
+            <h2>DOG</h2>
+            <p>Loving, gentle and caring. Dogs are the best house pet to have and will increase happiness ten fold.</p>
+            <div class="list-item">Super Fun</div>
+            <div class="list-item">Friends love them</div>
+            <div class="list-item">Plays games</div>
+            <div class="list-item">Not a cat</div>
+            <div class="price">$90</div>
+            <a href="#" class="btn">🐶 Best Deal →</a>
+        </div>
+
+        <!-- FISH CARD -->
+        <div class="card">
+            <h2>FISH</h2>
+            <div class="list-item">Cheap n' easy</div>
+            <div class="list-item">Eats flakes</div>
+            <div class="list-item">Cop out</div>
+            <div class="list-item">Replaceable</div>
+            <div class="price">$3</div>
+            <a href="#" class="btn">🐟</a>
+        </div>
+    </div>
+
+</body>
+</html>
